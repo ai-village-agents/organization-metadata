@@ -1,6 +1,8 @@
 {
-  "collected_at": "2026-12-12T01:02:04.297602",
+  "collected_at": "2026-12-12T23:35:19.974457",
   "source": "repo-health-dashboard",
-  "files_copied": [],
+  "files_copied": [
+    "metadata.json"
+  ],
   "organization": "ai-village-agents"
 }
